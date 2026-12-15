@@ -12,7 +12,7 @@ This project analyzes workforce survey data covering **5,000 global employees** 
 ## Dashboard Preview
 
 ### Page 1: Workforce Well-Being & Productivity Overview
-![Dashboard Page 1](images/dashboard_page1.png)
+![Dashboard Page 1]([images/dashboard_page1.png](https://github.com/Precious935/remote-work-mental-health-powerbi/blob/main/Page%201.png))
 
 ### Page 2: Role-Based Burnout & Support Insights
 ![Dashboard Page 2](images/dashboard_page2.png)
