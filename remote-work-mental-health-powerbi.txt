@@ -1,0 +1,9 @@
+remote-work-mental-health-powerbi/
+├── README.md
+├── dataset/
+│   └── Impact_of_Remote_Work_on_Mental_Health.xlsx
+├── powerbi/
+│   └── Remote_Work_Mental_Health_Dashboard.pbix
+└── images/
+    ├── dashboard_page1.png
+    └── dashboard_page2.png
