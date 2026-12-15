@@ -1,21 +1,7 @@
 # Impact of Remote Work on Mental Health & Productivity (Power BI Analysis)
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-
 ## Project Overview
 This project analyzes workforce survey data covering **5,000 global employees** across **Remote, Hybrid, and Onsite** work models to evaluate how modern work arrangements impact stress levels, mental health conditions, and workplace productivity. Completed as **Week 1** of my Data Analytics Internship at **Amdor Analytics**.
-
----
-
-## Dashboard Preview
-
-### Page 1: Workforce Well-Being & Productivity Overview
-![Dashboard Page 1]([images/dashboard_page1.png](https://github.com/Precious935/remote-work-mental-health-powerbi/blob/main/Page%201.png))
-
-### Page 2: Role-Based Burnout & Support Insights
-![Dashboard Page 2](images/dashboard_page2.png)
 
 ---
 
